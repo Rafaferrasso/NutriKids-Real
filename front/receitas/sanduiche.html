@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanduíche Natural - Nutri Kids</title>
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/receitas.css" />
+  <link rel="icon" href="../imagem/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <button id="btn-menu">☰</button>
+    <h1 class="titulo">Nutri Kids</h1>
+    <nav id="menu" class="menu-oculto">
+      <ul>
+        <li><a href="../home/feed.html">🏠 Feed Principal</a></li>
+        <li><a href="../categorias/cafe.html">☀️ Café da Manhã</a></li>
+        <li><a href="../categorias/lanche1.html">🍎 Lanche da Manhã</a></li>
+        <li><a href="../categorias/almoco.html">🍽️ Almoço Nutritivo</a></li>
+        <li><a href="../categorias/lanche2.html">🥪 Lanche da Tarde</a></li>
+        <li><a href="../categorias/janta.html">🌙 Janta Alegria</a></li>
+        <li><a href="../categorias/doce.html">🍰 Docinho Nutri</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="receita-completa">
+      <button class="btn-voltar-receita" onclick="window.location.href='../categorias/lanche2.html'">
+        <i class="fas fa-arrow-left"></i> Voltar ao Lanche da Tarde
+      </button>
+      
+      <div class="cabecalho-receita">
+        <h1>Sanduíche Natural</h1>
+        <img src="../imagem/sandu.jpeg" alt="Sanduíche Natural" class="imagem-principal" />
+        <p class="descricao-receita">Sanduíche saudável e colorido para o lanche escolar!</p>
+      </div>
+
+      <div class="conteudo-receita">
+        <div class="secao-ingredientes">
+          <h2><i class="fas fa-list"></i> Ingredientes</h2>
+          <ul class="lista-ingredientes">
+      <li>2 fatias de pão integral ou pão de forma sem açúcar</li>
+      <li>2 colheres de sopa de frango desfiado cozido</li>
+      <li>1 colher de sopa de cenoura ralada</li>
+      <li>1 colher de sopa de ricota amassada ou iogurte natural</li>
+      <li>Folhas de alface e fatias de tomate</li>
+    </ul>
+        </div>
+
+        <div class="secao-preparo">
+          <h2><i class="fas fa-utensils"></i> Modo de Preparo</h2>
+          <ol class="lista-preparo">
+      <li>Misture o frango desfiado com a ricota (ou iogurte) e a cenoura ralada, formando um patê.</li>
+      <li>Passe esse recheio sobre uma das fatias de pão.</li>
+      <li>Adicione a folha de alface e as fatias de tomate.</li>
+      <li>Feche o sanduíche com a outra fatia de pão.</li>
+      <li>Corte em quadradinhos ou triângulos para deixar mais atrativo para as crianças.</li>
+    </ol>
+        </div>
+
+        <div class="dicas-nutricionais">
+          <h3><i class="fas fa-heart"></i> Dica Nutricional</h3>
+          <p>Esse sanduíche é fonte de proteínas magras e fibras, ajudando na saciedade e fornecendo energia para as atividades das crianças.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Menu toggle
+    document.getElementById('btn-menu').addEventListener('click', function() {
+      const menu = document.getElementById('menu');
+      menu.classList.toggle('menu-oculto');
+    });
+  </script>
+</body>
+</html>
