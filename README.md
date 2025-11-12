@@ -1,12 +1,6 @@
 # Nutri Kids - Plataforma de Receitas Infantis
 
-![Logo Nutri Kids](Nutrikids/front/imagem/logo.png)
-
-## 📋 Sobre o Projeto
-
-Nutri Kids é uma plataforma digital desenvolvida para oferecer receitas saudáveis e divertidas para crianças. O sistema permite que usuários naveguem por receitas, criem suas próprias, interajam através de curtidas e comentários, além de classificar receitas por categorias.
-
-### 👦👧 Público-alvo
+![Logo Nutri Kids](../Nutrikids/front/imagem/logo.png)
 - Pais e responsáveis que buscam receitas saudáveis para crianças
 - Profissionais de nutrição infantil
 - Educadores que trabalham com alimentação saudável
